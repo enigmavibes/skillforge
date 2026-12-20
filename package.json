@@ -1,0 +1,59 @@
+{
+  "name": "@enigmavibes/skillforge",
+  "version": "0.1.0",
+  "description": "A fast, model-agnostic library of AI skills across 100+ domains — search, compose and load portable skills into any LLM (Claude, GPT, Gemini, local). Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "skillforge": "bin/skillforge.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "index.json"
+  ],
+  "scripts": {
+    "build": "node bin/skillforge.js build",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "skills",
+    "agent",
+    "agents",
+    "prompt",
+    "prompts",
+    "prompt-engineering",
+    "claude",
+    "openai",
+    "gpt",
+    "gemini",
+    "rag",
+    "model-agnostic",
+    "cli",
+    "library"
+  ],
+  "author": {
+    "name": "enigma",
+    "url": "https://github.com/enigmavibes"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enigmavibes/skillforge.git"
+  },
+  "homepage": "https://enigmavibes.github.io/skillforge/",
+  "bugs": {
+    "url": "https://github.com/enigmavibes/skillforge/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

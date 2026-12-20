@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse the skill catalog
+    url: https://enigmavibes.github.io/skillforge/
+    about: Search the full library before requesting a skill.

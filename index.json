@@ -1,0 +1,1932 @@
+{
+  "count": 105,
+  "domains": {
+    "ab-testing": 1,
+    "academic-writing": 1,
+    "frontend": 1,
+    "accounting": 1,
+    "algorithms": 1,
+    "authentication": 1,
+    "machine-learning": 1,
+    "interview": 1,
+    "decision-making": 1,
+    "photography": 1,
+    "sleep": 1,
+    "budgeting": 1,
+    "habits": 1,
+    "personal-branding": 1,
+    "caching": 1,
+    "color-theory": 1,
+    "ci-cd": 1,
+    "git": 1,
+    "writing": 1,
+    "cloud": 1,
+    "concurrency": 1,
+    "sales": 1,
+    "cooking": 1,
+    "privacy": 1,
+    "databases": 1,
+    "productivity": 1,
+    "conflict-resolution": 1,
+    "api-design": 1,
+    "devops": 1,
+    "code-review": 1,
+    "estimation": 1,
+    "data-analysis": 1,
+    "freelancing": 1,
+    "game-development": 1,
+    "communication": 1,
+    "graphql": 1,
+    "customer-support": 1,
+    "growth": 1,
+    "recruiting": 1,
+    "data-visualization": 1,
+    "go": 1,
+    "terraform": 1,
+    "kubernetes": 1,
+    "leadership": 1,
+    "language-learning": 1,
+    "learning": 1,
+    "linux": 1,
+    "observability": 1,
+    "investing": 1,
+    "mindfulness": 1,
+    "time-management": 1,
+    "meetings": 1,
+    "mentoring": 1,
+    "microservices": 1,
+    "mobile": 1,
+    "css": 1,
+    "javascript": 1,
+    "music-theory": 1,
+    "note-taking": 1,
+    "seo": 1,
+    "management": 1,
+    "performance": 1,
+    "personal-finance": 1,
+    "copywriting": 1,
+    "public-speaking": 1,
+    "pricing": 1,
+    "negotiation": 1,
+    "math": 1,
+    "networking": 1,
+    "python": 1,
+    "react": 1,
+    "contracts": 1,
+    "backend": 1,
+    "project-management": 1,
+    "rust": 1,
+    "refactoring": 1,
+    "security": 1,
+    "goal-setting": 1,
+    "travel": 1,
+    "social-media": 1,
+    "spreadsheets": 1,
+    "statistics": 1,
+    "storytelling": 1,
+    "health": 1,
+    "system-design": 1,
+    "debugging": 1,
+    "regex": 1,
+    "critical-thinking": 1,
+    "typescript": 1,
+    "agile": 1,
+    "mental-models": 1,
+    "ux-research": 1,
+    "startup": 1,
+    "ui-design": 1,
+    "creative-writing": 1,
+    "typography": 1,
+    "remote-work": 1,
+    "product": 1,
+    "resume": 1,
+    "software-engineering": 1,
+    "sql": 1,
+    "email": 1,
+    "prompt-engineering": 1,
+    "testing": 1,
+    "documentation": 1
+  },
+  "skills": [
+    {
+      "slug": "a-b-testing",
+      "name": "A/B Testing",
+      "domain": "ab-testing",
+      "description": "Run experiments that give trustworthy answers.",
+      "keywords": [
+        "ab testing",
+        "experiment",
+        "statistics",
+        "conversion"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "ab-testing/a-b-testing.md"
+    },
+    {
+      "slug": "academic-writing",
+      "name": "Academic Writing",
+      "domain": "academic-writing",
+      "description": "Write papers that are clear and rigorous.",
+      "keywords": [
+        "academic",
+        "research",
+        "paper",
+        "writing",
+        "thesis"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "academic-writing/academic-writing.md"
+    },
+    {
+      "slug": "accessible-ui",
+      "name": "Accessible UI",
+      "domain": "frontend",
+      "description": "Build interfaces usable by everyone.",
+      "keywords": [
+        "accessibility",
+        "a11y",
+        "frontend",
+        "wcag",
+        "aria"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "frontend/accessible-ui.md"
+    },
+    {
+      "slug": "accounting-basics",
+      "name": "Accounting Basics",
+      "domain": "accounting",
+      "description": "Read the numbers that run a business.",
+      "keywords": [
+        "accounting",
+        "finance",
+        "bookkeeping",
+        "cash flow"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "accounting/accounting-basics.md"
+    },
+    {
+      "slug": "algorithmic-problem-solving",
+      "name": "Algorithmic Problem Solving",
+      "domain": "algorithms",
+      "description": "Approach coding problems methodically.",
+      "keywords": [
+        "algorithms",
+        "data structures",
+        "complexity",
+        "interview"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "algorithms/algorithmic-problem-solving.md"
+    },
+    {
+      "slug": "auth-done-right",
+      "name": "Auth Done Right",
+      "domain": "authentication",
+      "description": "Authenticate and authorize users safely.",
+      "keywords": [
+        "auth",
+        "authentication",
+        "jwt",
+        "oauth",
+        "session"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "authentication/auth-done-right.md"
+    },
+    {
+      "slug": "avoiding-overfitting",
+      "name": "Avoiding Overfitting",
+      "domain": "machine-learning",
+      "description": "Build models that generalize to new data.",
+      "keywords": [
+        "machine learning",
+        "overfitting",
+        "validation",
+        "ml"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "machine-learning/avoiding-overfitting.md"
+    },
+    {
+      "slug": "behavioral-interviews-star",
+      "name": "Behavioral Interviews (STAR)",
+      "domain": "interview",
+      "description": "Answer \"tell me about a time…\" convincingly.",
+      "keywords": [
+        "interview",
+        "behavioral",
+        "star",
+        "career"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "interview/behavioral-interviews-star.md"
+    },
+    {
+      "slug": "better-decisions",
+      "name": "Better Decisions",
+      "domain": "decision-making",
+      "description": "Decide well under uncertainty.",
+      "keywords": [
+        "decision",
+        "thinking",
+        "reasoning",
+        "judgment"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "decision-making/better-decisions.md"
+    },
+    {
+      "slug": "better-photographs",
+      "name": "Better Photographs",
+      "domain": "photography",
+      "description": "Make stronger images with any camera.",
+      "keywords": [
+        "photography",
+        "composition",
+        "light",
+        "camera"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "photography/better-photographs.md"
+    },
+    {
+      "slug": "better-sleep",
+      "name": "Better Sleep",
+      "domain": "sleep",
+      "description": "Sleep deeper and wake rested.",
+      "keywords": [
+        "sleep",
+        "rest",
+        "health",
+        "recovery"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "sleep/better-sleep.md"
+    },
+    {
+      "slug": "budgeting-that-sticks",
+      "name": "Budgeting That Sticks",
+      "domain": "budgeting",
+      "description": "Direct your money on purpose.",
+      "keywords": [
+        "budget",
+        "money",
+        "spending",
+        "saving",
+        "personal finance"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "budgeting/budgeting-that-sticks.md"
+    },
+    {
+      "slug": "building-habits-that-stick",
+      "name": "Building Habits That Stick",
+      "domain": "habits",
+      "description": "Make good behaviours automatic.",
+      "keywords": [
+        "habits",
+        "behavior",
+        "productivity",
+        "routine"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "habits/building-habits-that-stick.md"
+    },
+    {
+      "slug": "building-in-public",
+      "name": "Building in Public",
+      "domain": "personal-branding",
+      "description": "Grow a reputation by sharing your work.",
+      "keywords": [
+        "personal branding",
+        "content",
+        "reputation",
+        "portfolio"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "personal-branding/building-in-public.md"
+    },
+    {
+      "slug": "caching-strategy",
+      "name": "Caching Strategy",
+      "domain": "caching",
+      "description": "Cache for speed without serving stale lies.",
+      "keywords": [
+        "cache",
+        "caching",
+        "performance",
+        "ttl",
+        "invalidation"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "caching/caching-strategy.md"
+    },
+    {
+      "slug": "choosing-colors",
+      "name": "Choosing Colors",
+      "domain": "color-theory",
+      "description": "Build palettes that work and include everyone.",
+      "keywords": [
+        "color",
+        "palette",
+        "design",
+        "contrast",
+        "accessibility"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "color-theory/choosing-colors.md"
+    },
+    {
+      "slug": "ci-cd-pipelines",
+      "name": "CI/CD Pipelines",
+      "domain": "ci-cd",
+      "description": "Automate build, test and deploy safely.",
+      "keywords": [
+        "ci",
+        "cd",
+        "pipeline",
+        "automation",
+        "deploy"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "ci-cd/ci-cd-pipelines.md"
+    },
+    {
+      "slug": "clean-git-history",
+      "name": "Clean Git History",
+      "domain": "git",
+      "description": "Commit and branch so history stays useful.",
+      "keywords": [
+        "git",
+        "commit",
+        "branch",
+        "rebase",
+        "version control"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "git/clean-git-history.md"
+    },
+    {
+      "slug": "clear-writing",
+      "name": "Clear Writing",
+      "domain": "writing",
+      "description": "Write so readers understand on the first pass.",
+      "keywords": [
+        "writing",
+        "clarity",
+        "editing",
+        "communication"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "writing/clear-writing.md"
+    },
+    {
+      "slug": "cloud-cost-control",
+      "name": "Cloud Cost Control",
+      "domain": "cloud",
+      "description": "Keep cloud bills predictable and low.",
+      "keywords": [
+        "cloud",
+        "cost",
+        "aws",
+        "finops",
+        "optimization"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "cloud/cloud-cost-control.md"
+    },
+    {
+      "slug": "concurrency-without-bugs",
+      "name": "Concurrency Without Bugs",
+      "domain": "concurrency",
+      "description": "Reason about parallel code safely.",
+      "keywords": [
+        "concurrency",
+        "threads",
+        "race condition",
+        "async",
+        "locks"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "concurrency/concurrency-without-bugs.md"
+    },
+    {
+      "slug": "consultative-selling",
+      "name": "Consultative Selling",
+      "domain": "sales",
+      "description": "Sell by solving problems, not pushing features.",
+      "keywords": [
+        "sales",
+        "selling",
+        "discovery",
+        "b2b"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "sales/consultative-selling.md"
+    },
+    {
+      "slug": "cooking-without-a-recipe",
+      "name": "Cooking Without a Recipe",
+      "domain": "cooking",
+      "description": "Improvise tasty meals from what you have.",
+      "keywords": [
+        "cooking",
+        "food",
+        "recipe",
+        "kitchen"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "cooking/cooking-without-a-recipe.md"
+    },
+    {
+      "slug": "data-privacy-by-design",
+      "name": "Data Privacy by Design",
+      "domain": "privacy",
+      "description": "Handle personal data responsibly.",
+      "keywords": [
+        "privacy",
+        "gdpr",
+        "data protection",
+        "pii"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "privacy/data-privacy-by-design.md"
+    },
+    {
+      "slug": "database-indexing",
+      "name": "Database Indexing",
+      "domain": "databases",
+      "description": "Index for fast queries without over-indexing.",
+      "keywords": [
+        "database",
+        "index",
+        "sql",
+        "query",
+        "performance"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "databases/database-indexing.md"
+    },
+    {
+      "slug": "deep-work",
+      "name": "Deep Work",
+      "domain": "productivity",
+      "description": "Protect focus for cognitively demanding work.",
+      "keywords": [
+        "productivity",
+        "focus",
+        "deep work",
+        "time management"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "productivity/deep-work.md"
+    },
+    {
+      "slug": "defusing-conflict",
+      "name": "Defusing Conflict",
+      "domain": "conflict-resolution",
+      "description": "Turn tension into understanding.",
+      "keywords": [
+        "conflict",
+        "communication",
+        "negotiation",
+        "relationships"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "conflict-resolution/defusing-conflict.md"
+    },
+    {
+      "slug": "designing-rest-apis",
+      "name": "Designing REST APIs",
+      "domain": "api-design",
+      "description": "Design clear, consistent, evolvable HTTP APIs.",
+      "keywords": [
+        "api",
+        "rest",
+        "http",
+        "endpoint",
+        "design"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "api-design/designing-rest-apis.md"
+    },
+    {
+      "slug": "dockerfile-best-practices",
+      "name": "Dockerfile Best Practices",
+      "domain": "devops",
+      "description": "Build small, fast, secure container images.",
+      "keywords": [
+        "docker",
+        "dockerfile",
+        "container",
+        "image",
+        "devops"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "devops/dockerfile-best-practices.md"
+    },
+    {
+      "slug": "effective-code-review",
+      "name": "Effective Code Review",
+      "domain": "code-review",
+      "description": "Review pull requests fast, kindly and usefully.",
+      "keywords": [
+        "code review",
+        "pull request",
+        "feedback",
+        "pr"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "code-review/effective-code-review.md"
+    },
+    {
+      "slug": "estimating-work",
+      "name": "Estimating Work",
+      "domain": "estimation",
+      "description": "Give estimates that survive contact with reality.",
+      "keywords": [
+        "estimation",
+        "planning",
+        "deadlines",
+        "forecasting"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "estimation/estimating-work.md"
+    },
+    {
+      "slug": "exploratory-data-analysis",
+      "name": "Exploratory Data Analysis",
+      "domain": "data-analysis",
+      "description": "Understand a dataset before modelling it.",
+      "keywords": [
+        "data",
+        "eda",
+        "analysis",
+        "statistics",
+        "pandas"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "data-analysis/exploratory-data-analysis.md"
+    },
+    {
+      "slug": "freelancing-well",
+      "name": "Freelancing Well",
+      "domain": "freelancing",
+      "description": "Run a sustainable freelance business.",
+      "keywords": [
+        "freelance",
+        "consulting",
+        "clients",
+        "rates"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "freelancing/freelancing-well.md"
+    },
+    {
+      "slug": "game-loop-feel",
+      "name": "Game Loop & Feel",
+      "domain": "game-development",
+      "description": "Make games that run smoothly and feel good.",
+      "keywords": [
+        "game",
+        "gamedev",
+        "loop",
+        "physics",
+        "feel"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "game-development/game-loop-feel.md"
+    },
+    {
+      "slug": "giving-feedback",
+      "name": "Giving Feedback",
+      "domain": "communication",
+      "description": "Give feedback people can actually use.",
+      "keywords": [
+        "feedback",
+        "communication",
+        "management",
+        "growth"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "communication/giving-feedback.md"
+    },
+    {
+      "slug": "graphql-schema-design",
+      "name": "GraphQL Schema Design",
+      "domain": "graphql",
+      "description": "Design schemas that are a joy to query.",
+      "keywords": [
+        "graphql",
+        "schema",
+        "api",
+        "query"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "graphql/graphql-schema-design.md"
+    },
+    {
+      "slug": "great-support-replies",
+      "name": "Great Support Replies",
+      "domain": "customer-support",
+      "description": "Resolve issues and build loyalty.",
+      "keywords": [
+        "support",
+        "customer service",
+        "help",
+        "communication"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "customer-support/great-support-replies.md"
+    },
+    {
+      "slug": "growth-experiments",
+      "name": "Growth Experiments",
+      "domain": "growth",
+      "description": "Grow with disciplined experimentation.",
+      "keywords": [
+        "growth",
+        "marketing",
+        "experiments",
+        "funnel"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "growth/growth-experiments.md"
+    },
+    {
+      "slug": "hiring-well",
+      "name": "Hiring Well",
+      "domain": "recruiting",
+      "description": "Run a fair, effective hiring process.",
+      "keywords": [
+        "recruiting",
+        "hiring",
+        "interview",
+        "talent"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "recruiting/hiring-well.md"
+    },
+    {
+      "slug": "honest-data-visualization",
+      "name": "Honest Data Visualization",
+      "domain": "data-visualization",
+      "description": "Make charts that inform rather than mislead.",
+      "keywords": [
+        "data viz",
+        "chart",
+        "visualization",
+        "graph",
+        "dashboard"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "data-visualization/honest-data-visualization.md"
+    },
+    {
+      "slug": "idiomatic-go",
+      "name": "Idiomatic Go",
+      "domain": "go",
+      "description": "Write simple, concurrent Go.",
+      "keywords": [
+        "go",
+        "golang",
+        "concurrency",
+        "goroutine"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "go/idiomatic-go.md"
+    },
+    {
+      "slug": "infrastructure-as-code",
+      "name": "Infrastructure as Code",
+      "domain": "terraform",
+      "description": "Manage infrastructure safely with code.",
+      "keywords": [
+        "terraform",
+        "iac",
+        "infrastructure",
+        "devops",
+        "cloud"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "terraform/infrastructure-as-code.md"
+    },
+    {
+      "slug": "kubernetes-deployments",
+      "name": "Kubernetes Deployments",
+      "domain": "kubernetes",
+      "description": "Deploy resilient workloads on Kubernetes.",
+      "keywords": [
+        "kubernetes",
+        "k8s",
+        "deployment",
+        "pod",
+        "devops"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "kubernetes/kubernetes-deployments.md"
+    },
+    {
+      "slug": "leading-a-team",
+      "name": "Leading a Team",
+      "domain": "leadership",
+      "description": "Earn trust and multiply the team.",
+      "keywords": [
+        "leadership",
+        "management",
+        "team",
+        "vision"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "leadership/leading-a-team.md"
+    },
+    {
+      "slug": "learning-a-language",
+      "name": "Learning a Language",
+      "domain": "language-learning",
+      "description": "Reach fluency with efficient practice.",
+      "keywords": [
+        "language",
+        "learning",
+        "fluency",
+        "vocabulary"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "language-learning/learning-a-language.md"
+    },
+    {
+      "slug": "learning-anything-faster",
+      "name": "Learning Anything Faster",
+      "domain": "learning",
+      "description": "Study for retention, not for feeling busy.",
+      "keywords": [
+        "learning",
+        "study",
+        "memory",
+        "spaced repetition"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "learning/learning-anything-faster.md"
+    },
+    {
+      "slug": "linux-command-line",
+      "name": "Linux Command Line",
+      "domain": "linux",
+      "description": "Work efficiently and safely in the shell.",
+      "keywords": [
+        "linux",
+        "shell",
+        "bash",
+        "terminal",
+        "cli"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "linux/linux-command-line.md"
+    },
+    {
+      "slug": "logs-metrics-traces",
+      "name": "Logs, Metrics, Traces",
+      "domain": "observability",
+      "description": "See what your system is doing in production.",
+      "keywords": [
+        "observability",
+        "logging",
+        "metrics",
+        "tracing",
+        "monitoring"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "observability/logs-metrics-traces.md"
+    },
+    {
+      "slug": "long-term-investing",
+      "name": "Long-Term Investing",
+      "domain": "investing",
+      "description": "Grow wealth with boring, proven principles.",
+      "keywords": [
+        "investing",
+        "stocks",
+        "index funds",
+        "portfolio",
+        "finance"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "investing/long-term-investing.md"
+    },
+    {
+      "slug": "managing-stress",
+      "name": "Managing Stress",
+      "domain": "mindfulness",
+      "description": "Stay calm and focused under pressure.",
+      "keywords": [
+        "stress",
+        "mindfulness",
+        "calm",
+        "wellbeing",
+        "mental health"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "mindfulness/managing-stress.md"
+    },
+    {
+      "slug": "managing-your-time",
+      "name": "Managing Your Time",
+      "domain": "time-management",
+      "description": "Spend attention on what matters.",
+      "keywords": [
+        "time management",
+        "priorities",
+        "productivity",
+        "planning"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "time-management/managing-your-time.md"
+    },
+    {
+      "slug": "meetings-worth-having",
+      "name": "Meetings Worth Having",
+      "domain": "meetings",
+      "description": "Run meetings that respect everyone’s time.",
+      "keywords": [
+        "meetings",
+        "facilitation",
+        "agenda",
+        "productivity"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "meetings/meetings-worth-having.md"
+    },
+    {
+      "slug": "mentoring-effectively",
+      "name": "Mentoring Effectively",
+      "domain": "mentoring",
+      "description": "Help someone grow faster.",
+      "keywords": [
+        "mentoring",
+        "coaching",
+        "growth",
+        "career"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "mentoring/mentoring-effectively.md"
+    },
+    {
+      "slug": "microservices-trade-offs",
+      "name": "Microservices Trade-offs",
+      "domain": "microservices",
+      "description": "Split services only when it pays off.",
+      "keywords": [
+        "microservices",
+        "architecture",
+        "distributed",
+        "services"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "microservices/microservices-trade-offs.md"
+    },
+    {
+      "slug": "mobile-ux-essentials",
+      "name": "Mobile UX Essentials",
+      "domain": "mobile",
+      "description": "Design apps that feel right on a phone.",
+      "keywords": [
+        "mobile",
+        "app",
+        "ux",
+        "ios",
+        "android"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "mobile/mobile-ux-essentials.md"
+    },
+    {
+      "slug": "modern-css-layout",
+      "name": "Modern CSS Layout",
+      "domain": "css",
+      "description": "Lay out pages with flexbox and grid confidently.",
+      "keywords": [
+        "css",
+        "flexbox",
+        "grid",
+        "layout",
+        "responsive"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "css/modern-css-layout.md"
+    },
+    {
+      "slug": "modern-javascript",
+      "name": "Modern JavaScript",
+      "domain": "javascript",
+      "description": "Write clean, async-safe JavaScript.",
+      "keywords": [
+        "javascript",
+        "js",
+        "async",
+        "await",
+        "es6"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "javascript/modern-javascript.md"
+    },
+    {
+      "slug": "music-theory-basics",
+      "name": "Music Theory Basics",
+      "domain": "music-theory",
+      "description": "Understand how songs are built.",
+      "keywords": [
+        "music",
+        "theory",
+        "chords",
+        "harmony",
+        "songwriting"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "music-theory/music-theory-basics.md"
+    },
+    {
+      "slug": "notes-that-compound",
+      "name": "Notes That Compound",
+      "domain": "note-taking",
+      "description": "Capture knowledge you can actually reuse.",
+      "keywords": [
+        "note-taking",
+        "notes",
+        "pkm",
+        "zettelkasten"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "note-taking/notes-that-compound.md"
+    },
+    {
+      "slug": "on-page-seo",
+      "name": "On-Page SEO",
+      "domain": "seo",
+      "description": "Help search engines and readers find your page.",
+      "keywords": [
+        "seo",
+        "search",
+        "content",
+        "keywords",
+        "ranking"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "seo/on-page-seo.md"
+    },
+    {
+      "slug": "one-on-one-meetings",
+      "name": "One-on-One Meetings",
+      "domain": "management",
+      "description": "Run 1:1s that build trust and unblock people.",
+      "keywords": [
+        "management",
+        "leadership",
+        "1:1",
+        "team"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "management/one-on-one-meetings.md"
+    },
+    {
+      "slug": "performance-optimization",
+      "name": "Performance Optimization",
+      "domain": "performance",
+      "description": "Speed up code by measuring, not guessing.",
+      "keywords": [
+        "performance",
+        "optimization",
+        "profiling",
+        "latency"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "performance/performance-optimization.md"
+    },
+    {
+      "slug": "personal-finance-basics",
+      "name": "Personal Finance Basics",
+      "domain": "personal-finance",
+      "description": "Build a stable financial foundation.",
+      "keywords": [
+        "finance",
+        "money",
+        "budget",
+        "saving",
+        "investing"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "personal-finance/personal-finance-basics.md"
+    },
+    {
+      "slug": "persuasive-copywriting",
+      "name": "Persuasive Copywriting",
+      "domain": "copywriting",
+      "description": "Write copy that gets people to act.",
+      "keywords": [
+        "copywriting",
+        "marketing",
+        "conversion",
+        "cta"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "copywriting/persuasive-copywriting.md"
+    },
+    {
+      "slug": "presenting-with-impact",
+      "name": "Presenting with Impact",
+      "domain": "public-speaking",
+      "description": "Hold attention and land your message.",
+      "keywords": [
+        "public speaking",
+        "presentation",
+        "slides",
+        "communication"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "public-speaking/presenting-with-impact.md"
+    },
+    {
+      "slug": "pricing-strategy",
+      "name": "Pricing Strategy",
+      "domain": "pricing",
+      "description": "Price on value, capture more of it.",
+      "keywords": [
+        "pricing",
+        "monetization",
+        "value",
+        "saas"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "pricing/pricing-strategy.md"
+    },
+    {
+      "slug": "principled-negotiation",
+      "name": "Principled Negotiation",
+      "domain": "negotiation",
+      "description": "Reach good agreements without damaging the relationship.",
+      "keywords": [
+        "negotiation",
+        "salary",
+        "deal",
+        "communication"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "negotiation/principled-negotiation.md"
+    },
+    {
+      "slug": "problem-solving-in-math",
+      "name": "Problem-Solving in Math",
+      "domain": "math",
+      "description": "Tackle maths problems with structure.",
+      "keywords": [
+        "math",
+        "mathematics",
+        "problem solving",
+        "proof"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "math/problem-solving-in-math.md"
+    },
+    {
+      "slug": "professional-networking",
+      "name": "Professional Networking",
+      "domain": "networking",
+      "description": "Build relationships that help both sides.",
+      "keywords": [
+        "networking",
+        "career",
+        "relationships",
+        "connections"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "networking/professional-networking.md"
+    },
+    {
+      "slug": "pythonic-code",
+      "name": "Pythonic Code",
+      "domain": "python",
+      "description": "Write idiomatic, readable Python.",
+      "keywords": [
+        "python",
+        "idiomatic",
+        "pep8",
+        "comprehension"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "python/pythonic-code.md"
+    },
+    {
+      "slug": "react-component-design",
+      "name": "React Component Design",
+      "domain": "react",
+      "description": "Build predictable, performant React UIs.",
+      "keywords": [
+        "react",
+        "hooks",
+        "components",
+        "state"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "react/react-component-design.md"
+    },
+    {
+      "slug": "reading-contracts",
+      "name": "Reading Contracts",
+      "domain": "contracts",
+      "description": "Understand an agreement before you sign.",
+      "keywords": [
+        "contracts",
+        "legal",
+        "agreement",
+        "terms"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "contracts/reading-contracts.md"
+    },
+    {
+      "slug": "robust-error-handling",
+      "name": "Robust Error Handling",
+      "domain": "backend",
+      "description": "Handle failures without corrupting state or hiding bugs.",
+      "keywords": [
+        "error handling",
+        "exceptions",
+        "backend",
+        "reliability"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "backend/robust-error-handling.md"
+    },
+    {
+      "slug": "running-a-project",
+      "name": "Running a Project",
+      "domain": "project-management",
+      "description": "Deliver on scope, time and trust.",
+      "keywords": [
+        "project management",
+        "planning",
+        "stakeholders",
+        "delivery"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "project-management/running-a-project.md"
+    },
+    {
+      "slug": "rust-ownership",
+      "name": "Rust Ownership",
+      "domain": "rust",
+      "description": "Work with the borrow checker, not against it.",
+      "keywords": [
+        "rust",
+        "ownership",
+        "borrow",
+        "memory safety"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "rust/rust-ownership.md"
+    },
+    {
+      "slug": "safe-refactoring",
+      "name": "Safe Refactoring",
+      "domain": "refactoring",
+      "description": "Improve code structure without changing behaviour.",
+      "keywords": [
+        "refactoring",
+        "clean code",
+        "tests",
+        "maintainability"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "refactoring/safe-refactoring.md"
+    },
+    {
+      "slug": "secure-coding-basics",
+      "name": "Secure Coding Basics",
+      "domain": "security",
+      "description": "Avoid the most common application vulnerabilities.",
+      "keywords": [
+        "security",
+        "owasp",
+        "vulnerability",
+        "appsec"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "security/secure-coding-basics.md"
+    },
+    {
+      "slug": "setting-goals-that-work",
+      "name": "Setting Goals That Work",
+      "domain": "goal-setting",
+      "description": "Turn ambitions into progress.",
+      "keywords": [
+        "goals",
+        "okr",
+        "planning",
+        "motivation"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "goal-setting/setting-goals-that-work.md"
+    },
+    {
+      "slug": "smart-travel-planning",
+      "name": "Smart Travel Planning",
+      "domain": "travel",
+      "description": "Travel more smoothly for less.",
+      "keywords": [
+        "travel",
+        "trip",
+        "planning",
+        "budget"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "travel/smart-travel-planning.md"
+    },
+    {
+      "slug": "social-media-hooks",
+      "name": "Social Media Hooks",
+      "domain": "social-media",
+      "description": "Stop the scroll and earn the first line of attention.",
+      "keywords": [
+        "social media",
+        "content",
+        "hook",
+        "engagement",
+        "marketing"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "social-media/social-media-hooks.md"
+    },
+    {
+      "slug": "spreadsheet-modeling",
+      "name": "Spreadsheet Modeling",
+      "domain": "spreadsheets",
+      "description": "Build sheets that are correct and auditable.",
+      "keywords": [
+        "excel",
+        "spreadsheet",
+        "formulas",
+        "modeling"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "spreadsheets/spreadsheet-modeling.md"
+    },
+    {
+      "slug": "statistical-thinking",
+      "name": "Statistical Thinking",
+      "domain": "statistics",
+      "description": "Draw honest conclusions from data.",
+      "keywords": [
+        "statistics",
+        "probability",
+        "inference",
+        "data"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "statistics/statistical-thinking.md"
+    },
+    {
+      "slug": "storytelling",
+      "name": "Storytelling",
+      "domain": "storytelling",
+      "description": "Make ideas stick with narrative.",
+      "keywords": [
+        "storytelling",
+        "narrative",
+        "communication",
+        "writing"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "storytelling/storytelling.md"
+    },
+    {
+      "slug": "sustainable-fitness",
+      "name": "Sustainable Fitness",
+      "domain": "health",
+      "description": "Get fitter with habits that last.",
+      "keywords": [
+        "fitness",
+        "health",
+        "exercise",
+        "habits"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "health/sustainable-fitness.md"
+    },
+    {
+      "slug": "system-design-interview",
+      "name": "System Design Interview",
+      "domain": "system-design",
+      "description": "Structure a scalable-system design answer.",
+      "keywords": [
+        "system design",
+        "scalability",
+        "architecture",
+        "interview"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "system-design/system-design-interview.md"
+    },
+    {
+      "slug": "systematic-debugging",
+      "name": "Systematic Debugging",
+      "domain": "debugging",
+      "description": "Find root causes instead of guessing.",
+      "keywords": [
+        "debugging",
+        "bug",
+        "root cause",
+        "troubleshooting"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "debugging/systematic-debugging.md"
+    },
+    {
+      "slug": "taming-regular-expressions",
+      "name": "Taming Regular Expressions",
+      "domain": "regex",
+      "description": "Write regex that is correct and maintainable.",
+      "keywords": [
+        "regex",
+        "regular expression",
+        "pattern",
+        "matching"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "regex/taming-regular-expressions.md"
+    },
+    {
+      "slug": "thinking-clearly",
+      "name": "Thinking Clearly",
+      "domain": "critical-thinking",
+      "description": "Reason well and avoid common fallacies.",
+      "keywords": [
+        "critical thinking",
+        "reasoning",
+        "logic",
+        "bias"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "critical-thinking/thinking-clearly.md"
+    },
+    {
+      "slug": "typescript-typing",
+      "name": "TypeScript Typing",
+      "domain": "typescript",
+      "description": "Use the type system to catch bugs, not fight it.",
+      "keywords": [
+        "typescript",
+        "types",
+        "generics",
+        "type safety"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "typescript/typescript-typing.md"
+    },
+    {
+      "slug": "useful-agile",
+      "name": "Useful Agile",
+      "domain": "agile",
+      "description": "Deliver value iteratively without cargo-culting ceremonies.",
+      "keywords": [
+        "agile",
+        "scrum",
+        "sprint",
+        "iteration"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "agile/useful-agile.md"
+    },
+    {
+      "slug": "useful-mental-models",
+      "name": "Useful Mental Models",
+      "domain": "mental-models",
+      "description": "Think with reusable models.",
+      "keywords": [
+        "mental models",
+        "decision",
+        "thinking",
+        "frameworks"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "mental-models/useful-mental-models.md"
+    },
+    {
+      "slug": "user-interviews",
+      "name": "User Interviews",
+      "domain": "ux-research",
+      "description": "Learn what users actually need.",
+      "keywords": [
+        "ux",
+        "research",
+        "interview",
+        "usability"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "ux-research/user-interviews.md"
+    },
+    {
+      "slug": "validating-a-startup-idea",
+      "name": "Validating a Startup Idea",
+      "domain": "startup",
+      "description": "Test demand before building the product.",
+      "keywords": [
+        "startup",
+        "validation",
+        "mvp",
+        "customers",
+        "lean"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "startup/validating-a-startup-idea.md"
+    },
+    {
+      "slug": "visual-hierarchy",
+      "name": "Visual Hierarchy",
+      "domain": "ui-design",
+      "description": "Guide the eye to what matters.",
+      "keywords": [
+        "ui",
+        "design",
+        "hierarchy",
+        "layout",
+        "visual"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "ui-design/visual-hierarchy.md"
+    },
+    {
+      "slug": "vivid-prose",
+      "name": "Vivid Prose",
+      "domain": "creative-writing",
+      "description": "Write fiction that shows, not tells.",
+      "keywords": [
+        "creative writing",
+        "fiction",
+        "prose",
+        "show dont tell"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "creative-writing/vivid-prose.md"
+    },
+    {
+      "slug": "web-typography",
+      "name": "Web Typography",
+      "domain": "typography",
+      "description": "Set type that is readable and beautiful.",
+      "keywords": [
+        "typography",
+        "fonts",
+        "type",
+        "readability"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "typography/web-typography.md"
+    },
+    {
+      "slug": "working-remotely",
+      "name": "Working Remotely",
+      "domain": "remote-work",
+      "description": "Be effective and visible from anywhere.",
+      "keywords": [
+        "remote work",
+        "distributed",
+        "async",
+        "communication"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "remote-work/working-remotely.md"
+    },
+    {
+      "slug": "writing-a-prd",
+      "name": "Writing a PRD",
+      "domain": "product",
+      "description": "Specify what to build and why, crisply.",
+      "keywords": [
+        "product",
+        "prd",
+        "spec",
+        "requirements",
+        "management"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "product/writing-a-prd.md"
+    },
+    {
+      "slug": "writing-a-strong-resume",
+      "name": "Writing a Strong Resume",
+      "domain": "resume",
+      "description": "Get past the 10-second scan and the ATS.",
+      "keywords": [
+        "resume",
+        "cv",
+        "career",
+        "job",
+        "hiring"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "resume/writing-a-strong-resume.md"
+    },
+    {
+      "slug": "writing-clean-code",
+      "name": "Writing Clean Code",
+      "domain": "software-engineering",
+      "description": "Make code readable, simple and easy to change.",
+      "keywords": [
+        "clean code",
+        "readability",
+        "refactoring",
+        "naming"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "software-engineering/writing-clean-code.md"
+    },
+    {
+      "slug": "writing-clear-sql",
+      "name": "Writing Clear SQL",
+      "domain": "sql",
+      "description": "Write correct, readable analytical SQL.",
+      "keywords": [
+        "sql",
+        "query",
+        "join",
+        "cte",
+        "window function"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "sql/writing-clear-sql.md"
+    },
+    {
+      "slug": "writing-effective-emails",
+      "name": "Writing Effective Emails",
+      "domain": "email",
+      "description": "Get replies with short, clear emails.",
+      "keywords": [
+        "email",
+        "communication",
+        "writing",
+        "outreach"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "email/writing-effective-emails.md"
+    },
+    {
+      "slug": "writing-effective-prompts",
+      "name": "Writing Effective Prompts",
+      "domain": "prompt-engineering",
+      "description": "Get reliable results from language models.",
+      "keywords": [
+        "prompt",
+        "llm",
+        "ai",
+        "prompt engineering",
+        "instructions"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "prompt-engineering/writing-effective-prompts.md"
+    },
+    {
+      "slug": "writing-good-tests",
+      "name": "Writing Good Tests",
+      "domain": "testing",
+      "description": "Write tests that catch bugs and survive refactors.",
+      "keywords": [
+        "testing",
+        "unit test",
+        "tdd",
+        "coverage"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "testing/writing-good-tests.md"
+    },
+    {
+      "slug": "writing-great-docs",
+      "name": "Writing Great Docs",
+      "domain": "documentation",
+      "description": "Documentation people actually use.",
+      "keywords": [
+        "documentation",
+        "docs",
+        "readme",
+        "technical writing"
+      ],
+      "models": [
+        "all"
+      ],
+      "version": "1.0.0",
+      "path": "documentation/writing-great-docs.md"
+    }
+  ]
+}

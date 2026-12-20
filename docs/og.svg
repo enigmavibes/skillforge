@@ -1,0 +1,49 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d0a1a"/><stop offset="1" stop-color="#1a1240"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientTransform="translate(200 80) scale(620)">
+      <stop stop-color="#7c3aed" stop-opacity="0.45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientTransform="translate(1150 560) scale(560)">
+      <stop stop-color="#d946ef" stop-opacity="0.35"/><stop offset="1" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="110" y1="120" x2="290" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/><stop offset="0.55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="title" x1="110" y1="330" x2="700" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/><stop offset="0.55" stop-color="#c4b5fd"/><stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- logo tile -->
+  <g transform="translate(96,120)">
+    <rect width="150" height="150" rx="36" fill="url(#tile)"/>
+    <rect x="44" y="92" width="62" height="13" rx="5" fill="#ffffff" opacity="0.45"/>
+    <rect x="38" y="76" width="74" height="13" rx="5" fill="#ffffff" opacity="0.7"/>
+    <rect x="32" y="60" width="86" height="14" rx="5" fill="#ffffff"/>
+    <path d="M82 30 L66 66 L78 66 L70 98 L95 58 L82 58 L91 30 Z" fill="#a5f3fc"/>
+  </g>
+
+  <text x="270" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="url(#title)" letter-spacing="-3">skillforge</text>
+  <text x="272" y="255" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#a79fd6">a fast, model-agnostic library of AI skills</text>
+
+  <text x="96" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#ece9ff">Search, compose &amp; load expert skills into any LLM.</text>
+  <text x="96" y="452" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#ece9ff">Claude · GPT · Gemini · local.</text>
+
+  <!-- pills -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600">
+    <rect x="96" y="505" width="190" height="56" rx="28" fill="#1a1536" stroke="#2d2456"/>
+    <text x="191" y="542" fill="#67e8f9" text-anchor="middle">105 skills</text>
+    <rect x="300" y="505" width="215" height="56" rx="28" fill="#1a1536" stroke="#2d2456"/>
+    <text x="407" y="542" fill="#67e8f9" text-anchor="middle">105 domains</text>
+    <rect x="529" y="505" width="250" height="56" rx="28" fill="#1a1536" stroke="#2d2456"/>
+    <text x="654" y="542" fill="#67e8f9" text-anchor="middle">0 dependencies</text>
+  </g>
+
+  <text x="1104" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#8b82bd" text-anchor="end">github.com/enigmavibes/skillforge</text>
+</svg>
