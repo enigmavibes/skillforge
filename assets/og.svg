@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0716"/><stop offset="1" stop-color="#1a0f33"/></linearGradient>
+    <radialGradient id="og-g1" cx="0.15" cy="0.1" r="0.7"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.5"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="og-g2" cx="0.95" cy="0.95" r="0.6"><stop offset="0" stop-color="#ec4899" stop-opacity="0.32"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <linearGradient id="og-t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e9d5ff"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <rect width="1200" height="630" fill="url(#og-g1)"/>
+  <rect width="1200" height="630" fill="url(#og-g2)"/>
+  <g transform="translate(90 96) scale(0.36)">
+    <defs>
+    <linearGradient id="sf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.55" stop-color="#4c1d95"/>
+      <stop offset="1" stop-color="#9333ea"/>
+    </linearGradient>
+    <radialGradient id="sf-glow" cx="0.58" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#f0abfc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f0abfc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sf-anvil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="sf-spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#sf-bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#sf-glow)"/>
+  <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="3"/>
+  <path fill="url(#sf-spark)" d="M300 70 Q309 141 374 150 Q309 159 300 230 Q291 159 226 150 Q291 141 300 70 Z"/>
+  <path fill="#ffffff" fill-opacity="0.9" d="M392 92 Q396 117 420 121 Q396 125 392 150 Q388 125 364 121 Q388 117 392 92 Z"/>
+  <circle cx="214" cy="104" r="7" fill="#f0abfc"/>
+  <circle cx="404" cy="196" r="5" fill="#67e8f9"/>
+  <path fill="url(#sf-anvil)" d="M58 258 Q104 250 152 248 L424 248 L424 290 Q388 294 362 304 L332 332 L332 350 L384 362 L396 392 L138 392 L150 362 L202 350 L202 332 L178 308 Q162 296 150 294 Q102 292 58 258 Z"/>
+  <path fill="#7c3aed" fill-opacity="0.18" d="M152 248 L424 248 L424 262 L152 262 Z"/>
+  </g>
+  <text x="300" y="168" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" fill="#ffffff" letter-spacing="-3">skillforge</text>
+  <text x="302" y="222" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#b3a9da">open-source expert skills for every AI</text>
+  <text x="90" y="372" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#og-t)" letter-spacing="-1.5">129 deep skills. One command.</text>
+  <text x="90" y="430" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#d8d2f5">Claude Code · Codex · Copilot · Cursor · Gemini · Windsurf · Zed · +16 more</text>
+  <rect x="90" y="482" width="760" height="70" rx="16" fill="#07040f" stroke="#3a2e63" stroke-width="2"/>
+  <text x="116" y="527" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="27" fill="#a78bfa">$ <tspan fill="#67e8f9">npx</tspan><tspan fill="#f1eeff"> @enigmavibes/skillforge </tspan><tspan fill="#f0abfc">add</tspan><tspan fill="#f1eeff"> code-review</tspan></text>
+  <text x="1110" y="527" text-anchor="end" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#8178ab">MIT · zero deps</text>
+</svg>

@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Browse the skill catalog
+  - name: Browse the catalog
     url: https://enigmavibes.github.io/skillforge/
-    about: Search the full library before requesting a skill.
+    about: Search all skills before suggesting a new one.
+  - name: Contributing guide
+    url: https://github.com/enigmavibes/skillforge/blob/main/CONTRIBUTING.md
+    about: How to add or improve a skill in 3 steps.

@@ -1,0 +1,15 @@
+{
+  "title": "AI engineer",
+  "icon": "🧠",
+  "description": "Build with LLMs: prompting, RAG, evals, agents, MCP servers and the ML fundamentals behind them.",
+  "skills": [
+    "prompt-engineering",
+    "rag-systems",
+    "llm-evals",
+    "ai-agent-design",
+    "mcp-server-design",
+    "machine-learning-models",
+    "python",
+    "statistical-thinking"
+  ]
+}

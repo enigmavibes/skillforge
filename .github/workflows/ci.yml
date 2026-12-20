@@ -4,27 +4,35 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
+  validate:
+    name: Validate skills
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate every skill and pack (strict)
+        run: node scripts/validate.mjs --strict
+      - name: Build the website
+        run: node scripts/build-site.mjs
+
   test:
+    name: Test (${{ matrix.os }}, Node ${{ matrix.node }})
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
-        node: [18, 20, 22]
+        node: [18, 20, 22, 24]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
-      - name: Test
-        run: node --test
-      - name: Validate skills
-        run: node bin/skillforge.js validate
-      - name: Index is up to date
-        run: |
-          node bin/skillforge.js build
-          git diff --exit-code index.json
-        shell: bash
+      - run: node --test

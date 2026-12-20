@@ -1,0 +1,15 @@
+{
+  "title": "Product designer",
+  "icon": "🎨",
+  "description": "Interfaces that look great and work for everyone: hierarchy, type, color, systems, copy and research.",
+  "skills": [
+    "visual-hierarchy",
+    "typography",
+    "color-palettes",
+    "design-systems",
+    "ux-writing",
+    "user-interviews",
+    "web-accessibility",
+    "frontend-design"
+  ]
+}

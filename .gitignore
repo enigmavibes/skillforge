@@ -1,3 +1,6 @@
+_site/
+index.json
 node_modules/
 *.log
+*.tgz
 .DS_Store

@@ -1,0 +1,15 @@
+{
+  "title": "Starter kit",
+  "icon": "✨",
+  "description": "The essentials every AI assistant should know: clean code, reviews, debugging, tests, git, clear writing and good prompts.",
+  "skills": [
+    "writing-clean-code",
+    "code-review",
+    "systematic-debugging",
+    "writing-good-tests",
+    "git-workflow",
+    "clear-writing",
+    "prompt-engineering",
+    "decision-making"
+  ]
+}

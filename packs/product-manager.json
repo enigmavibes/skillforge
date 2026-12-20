@@ -1,0 +1,15 @@
+{
+  "title": "Product manager",
+  "icon": "🧭",
+  "description": "Discover, specify and deliver the right thing: PRDs, discovery, roadmaps, estimates and experiments.",
+  "skills": [
+    "writing-a-prd",
+    "product-discovery",
+    "roadmapping",
+    "agile-delivery",
+    "estimation",
+    "user-interviews",
+    "ab-testing",
+    "effective-meetings"
+  ]
+}
