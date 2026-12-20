@@ -1,7 +1,7 @@
 {
   "name": "@enigmavibes/skillforge",
-  "version": "0.1.0",
-  "description": "A fast, model-agnostic library of AI skills across 100+ domains — search, compose and load portable skills into any LLM (Claude, GPT, Gemini, local). Zero dependencies.",
+  "version": "1.0.0",
+  "description": "129 deep, expert Agent Skills across 15 domains — install any skill, domain or pack into Claude Code, Codex, Copilot, Cursor, Gemini, Windsurf, Zed and 16 more AI tools with one command, or download them for any chat AI. Zero dependencies.",
   "type": "module",
   "bin": {
     "skillforge": "bin/skillforge.js"
@@ -13,32 +13,45 @@
     "bin",
     "src",
     "skills",
+    "packs",
+    "community",
+    "templates",
     "index.json"
   ],
   "scripts": {
+    "new": "node bin/skillforge.js new",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test",
+    "check": "node scripts/validate.mjs --strict && node --test",
     "build": "node bin/skillforge.js build",
-    "test": "node --test"
+    "site": "node scripts/build-site.mjs",
+    "prepublishOnly": "node scripts/validate.mjs --strict && node bin/skillforge.js build && node --test"
   },
   "engines": {
     "node": ">=18"
   },
   "keywords": [
+    "agent-skills",
+    "skills",
+    "skill-md",
     "ai",
     "llm",
-    "skills",
-    "agent",
-    "agents",
-    "prompt",
-    "prompts",
-    "prompt-engineering",
     "claude",
+    "claude-code",
+    "codex",
     "openai",
-    "gpt",
+    "copilot",
+    "cursor",
     "gemini",
-    "rag",
+    "windsurf",
+    "zed",
+    "agents",
+    "agents-md",
+    "prompt-engineering",
+    "prompts",
     "model-agnostic",
     "cli",
-    "library"
+    "mcp"
   ],
   "author": {
     "name": "enigma",

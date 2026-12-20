@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="skillforge">
+  <defs>
+    <linearGradient id="sf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.55" stop-color="#4c1d95"/>
+      <stop offset="1" stop-color="#9333ea"/>
+    </linearGradient>
+    <radialGradient id="sf-glow" cx="0.58" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#f0abfc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f0abfc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sf-anvil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="sf-spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+  </defs>
+  
+  
+  
+  <path fill="url(#sf-spark)" d="M300 70 Q309 141 374 150 Q309 159 300 230 Q291 159 226 150 Q291 141 300 70 Z"/>
+  <path fill="#ffffff" fill-opacity="0.9" d="M392 92 Q396 117 420 121 Q396 125 392 150 Q388 125 364 121 Q388 117 392 92 Z"/>
+  <circle cx="214" cy="104" r="7" fill="#f0abfc"/>
+  <circle cx="404" cy="196" r="5" fill="#67e8f9"/>
+  <path fill="url(#sf-anvil)" d="M58 258 Q104 250 152 248 L424 248 L424 290 Q388 294 362 304 L332 332 L332 350 L384 362 L396 392 L138 392 L150 362 L202 350 L202 332 L178 308 Q162 296 150 294 Q102 292 58 258 Z"/>
+  <path fill="#7c3aed" fill-opacity="0.18" d="M152 248 L424 248 L424 262 L152 262 Z"/>
+</svg>

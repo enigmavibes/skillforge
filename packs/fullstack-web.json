@@ -1,0 +1,19 @@
+{
+  "title": "Full-stack web",
+  "icon": "🌐",
+  "description": "Ship modern web apps end to end — UI, accessibility, APIs, auth, data, performance and security.",
+  "skills": [
+    "react",
+    "typescript",
+    "css-layout",
+    "frontend-design",
+    "web-accessibility",
+    "web-performance",
+    "rest-api-design",
+    "authentication",
+    "sql",
+    "database-indexing",
+    "writing-good-tests",
+    "secure-coding"
+  ]
+}

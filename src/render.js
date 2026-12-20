@@ -1,34 +1,39 @@
-// Render selected skills into a context payload for any model (model-agnostic).
+// Render skills as context for any model API (model-agnostic).
 
-const HEADER =
-  'You have been given the following expert skills. Apply the relevant ones to the user\'s task. ' +
-  'Each skill is a focused set of best practices.';
+export const FORMATS = ['markdown', 'claude', 'openai', 'gemini', 'mistral', 'ollama', 'json', 'raw'];
 
-export function toText(skills) {
-  const blocks = skills.map((s) => {
-    const kw = s.keywords?.length ? `\n_Keywords: ${s.keywords.join(', ')}_` : '';
-    return `## Skill: ${s.name}  (${s.domain})\n${s.description || ''}${kw}\n\n${s.body || ''}`;
-  });
-  return `${HEADER}\n\n${blocks.join('\n\n---\n\n')}`;
+const HEADER = (n) =>
+  `You have access to the following expert skill${n > 1 ? 's' : ''}. ` +
+  "Apply whichever are relevant to the user's request, follow their workflows and checklists, and respect their output formats.";
+
+/** A single prompt block containing the skills (works with any chat model). */
+export function toPrompt(skills) {
+  const blocks = skills.map((s) => `<skill name="${s.name}" title="${s.title}">\n${s.description}\n\n${s.body.trim()}\n</skill>`);
+  return `${HEADER(skills.length)}\n\n${blocks.join('\n\n')}`;
 }
 
 /**
- * render(skills, { format }) → payload shaped for the target model.
- *   markdown/text → string   ·   claude → { system }
- *   openai → [{role:'system',content}]   ·   json → array of skill records
+ * render(skills, { format }) →
+ *   markdown → string · raw → concatenated SKILL.md files · json → records
+ *   claude → { system } · openai / mistral → [{ role: 'system', content }]
+ *   gemini → { systemInstruction: { parts: [{ text }] } } · ollama → { system }
  */
 export function render(skills, { format = 'markdown' } = {}) {
   const list = Array.isArray(skills) ? skills : [skills];
   switch (format) {
     case 'json':
-      return list.map(({ score, ...s }) => s);
+      return list.map(({ raw, meta, hasFrontmatter, score, ...s }) => s);
+    case 'raw':
+      return list.map((s) => s.raw.trim()).join('\n\n---\n\n') + '\n';
     case 'claude':
-      return { system: toText(list) };
+    case 'ollama':
+      return { system: toPrompt(list) };
     case 'openai':
-      return [{ role: 'system', content: toText(list) }];
-    case 'text':
-    case 'markdown':
+    case 'mistral':
+      return [{ role: 'system', content: toPrompt(list) }];
+    case 'gemini':
+      return { systemInstruction: { parts: [{ text: toPrompt(list) }] } };
     default:
-      return toText(list);
+      return toPrompt(list);
   }
 }

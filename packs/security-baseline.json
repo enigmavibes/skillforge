@@ -1,0 +1,14 @@
+{
+  "title": "Security baseline",
+  "icon": "🛡️",
+  "description": "Defensive security for every codebase: secure coding, threat models, secrets, dependencies and reviews.",
+  "skills": [
+    "secure-coding",
+    "threat-modeling",
+    "secrets-management",
+    "dependency-security",
+    "security-code-review",
+    "authentication",
+    "privacy-by-design"
+  ]
+}

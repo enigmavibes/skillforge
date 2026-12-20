@@ -1,0 +1,17 @@
+{
+  "title": "DevOps & SRE",
+  "icon": "☁️",
+  "description": "Build, ship and run reliably: containers, Kubernetes, CI/CD, IaC, observability and incidents.",
+  "skills": [
+    "dockerfile-best-practices",
+    "kubernetes-deployments",
+    "ci-cd-pipelines",
+    "terraform",
+    "observability",
+    "incident-response",
+    "cloud-cost-optimization",
+    "linux-command-line",
+    "shell-scripting",
+    "secrets-management"
+  ]
+}

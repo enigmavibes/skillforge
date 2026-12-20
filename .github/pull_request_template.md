@@ -1,9 +1,9 @@
-## What this changes
+## What does this PR do?
 
-<!-- New skill(s)? Fix? Feature? -->
+<!-- New skill? Improvement? CLI or website change? -->
 
 ## Checklist
-- [ ] `npm test` passes
-- [ ] `node bin/skillforge.js validate` passes
-- [ ] Rebuilt the index (`node bin/skillforge.js build`) and committed `index.json` + `docs/skills.json`
-- [ ] New skills are specific, concise and model-neutral
+
+- [ ] `npm run check` passes (validator in strict mode + tests)
+- [ ] Skills are original, specific and expert-level (no copied text)
+- [ ] `name` matches the folder and the `description` says "Use when …"

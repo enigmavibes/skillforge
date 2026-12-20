@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>skillforge — expert skills for every AI</title>
+  <meta name="description" content="An open-source library of 125+ deep, expert Agent Skills across 15 domains. Install any skill, domain or pack into Claude Code, Codex, Copilot, Cursor, Gemini, Windsurf and more with one command — or download it for any chat AI." />
+  <meta name="theme-color" content="#0b0716" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="skillforge — expert skills for every AI" />
+  <meta property="og:description" content="125+ deep Agent Skills. One command to install them in Claude Code, Codex, Copilot, Cursor, Gemini and more." />
+  <meta property="og:image" content="https://enigmavibes.github.io/skillforge/og.png" />
+  <meta property="og:url" content="https://enigmavibes.github.io/skillforge/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#/" aria-label="skillforge home">
+        <img src="assets/logo.svg" alt="" width="34" height="34" />
+        <span>skillforge</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#/skills" data-nav="skills">Skills</a>
+        <a href="#/domains" data-nav="domains">Domains</a>
+        <a href="#/packs" data-nav="packs">Packs</a>
+        <a href="#/tools" data-nav="tools">Tools</a>
+        <a href="#/community" data-nav="community">Community</a>
+        <a href="#/docs" data-nav="docs">Docs</a>
+      </nav>
+      <div class="top-actions">
+        <button class="search-trigger" id="openPalette" aria-label="Search skills">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.38A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>
+          <span>Search</span><kbd>/</kbd>
+        </button>
+        <div class="tool-switch" id="toolSwitch"></div>
+        <a class="cart-btn" href="#/builder" id="cartBtn" aria-label="Pack builder">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Zm2 1.3v6.5l6 3v-6.5l-6-3Zm14 0-6 3v6.5l6-3V8.8ZM12 5.2 6.4 8 12 10.8 17.6 8 12 5.2Z"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <a class="gh-btn" href="https://github.com/enigmavibes/skillforge" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          <span>Star</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1"><div class="loading">Loading the library…</div></main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" width="40" height="40" />
+        <div>
+          <strong>skillforge</strong>
+          <p>Open-source expert skills for every AI. MIT licensed.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#/skills">Skills</a><a href="#/packs">Packs</a><a href="#/builder">Pack builder</a><a href="#/tools">Tools</a>
+        <a href="#/docs">Docs</a><a href="#/docs/contributing">Contribute</a>
+        <a href="https://github.com/enigmavibes/skillforge" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.npmjs.com/package/@enigmavibes/skillforge" target="_blank" rel="noopener">npm</a>
+      </div>
+      <p class="footer-note">Product names and logos are trademarks of their respective owners and are shown only to indicate compatibility. skillforge is not affiliated with or endorsed by them.</p>
+    </div>
+  </footer>
+
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box" role="dialog" aria-label="Search skills">
+      <input id="paletteInput" type="search" placeholder="Search 125+ skills, domains and packs…" autocomplete="off" />
+      <div class="palette-results" id="paletteResults"></div>
+      <div class="palette-hint"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

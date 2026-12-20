@@ -1,0 +1,15 @@
+{
+  "title": "Data scientist",
+  "icon": "📊",
+  "description": "From raw data to decisions: EDA, statistics, ML, experiments, SQL and clear charts.",
+  "skills": [
+    "exploratory-data-analysis",
+    "statistical-thinking",
+    "machine-learning-models",
+    "ab-testing",
+    "data-visualization",
+    "sql",
+    "python",
+    "spreadsheet-modeling"
+  ]
+}

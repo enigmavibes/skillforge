@@ -1,0 +1,18 @@
+name: ✎ Improve a skill
+description: Something in a skill is wrong, outdated or could be much better
+title: "[improve] "
+labels: [improvement]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name
+      placeholder: e.g. kubernetes-deployments
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What should change, and why?
+    validations:
+      required: true

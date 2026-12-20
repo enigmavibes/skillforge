@@ -1,0 +1,17 @@
+{
+  "title": "Backend & APIs",
+  "icon": "🧩",
+  "description": "Design robust services: API design, errors, caching, data, auth, concurrency and observability.",
+  "skills": [
+    "rest-api-design",
+    "graphql-schema-design",
+    "error-handling",
+    "caching-strategy",
+    "database-indexing",
+    "sql",
+    "authentication",
+    "concurrency",
+    "observability",
+    "system-design"
+  ]
+}
